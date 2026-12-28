@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><rect width="400" height="300" fill="#f5f7fa"/>
+<text x="200" y="32" font-family="Tahoma, Arial" font-size="18" fill="#16324f" text-anchor="middle" font-weight="bold">مخطط توضيحي DEMO</text>
+<rect x="40" y="60" width="170" height="140" fill="#fff" stroke="#16324f" stroke-width="4"/><rect x="40" y="60" width="170" height="140" fill="none" stroke="#9fb0c2" stroke-dasharray="6 6" transform="translate(10 10) scale(.9)" transform-origin="40 60"/>
+<g transform="translate(250,60)" fill="#22476e"><rect x="0" y="170" width="100" height="28" rx="3"/><rect x="0" y="138" width="100" height="28" rx="3"/><rect x="0" y="106" width="100" height="28" rx="3"/><rect x="0" y="74" width="100" height="28" rx="3"/></g>
+<text x="200" y="285" font-family="Tahoma, Arial" font-size="15" fill="#5c6b7a" text-anchor="middle">مسطح 12 × 10 م — أرضي + 3 أدوار متكررة</text></svg>
